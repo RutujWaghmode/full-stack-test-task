@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Node / npm
+node_modules/
+npm-debug.log
+
+# PHP / IDE
+*.env
+vendor/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Temporary / cache
+*.tmp
+*.bak
+*.swp
